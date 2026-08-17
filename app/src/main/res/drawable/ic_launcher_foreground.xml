@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Viewfinder Corners -->
+    <!-- Top Left -->
+    <path
+        android:pathData="M34,42 L34,34 L42,34"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="3.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:fillColor="#00000000" />
+    <!-- Top Right -->
+    <path
+        android:pathData="M66,34 L74,34 L74,42"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="3.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:fillColor="#00000000" />
+    <!-- Bottom Left -->
+    <path
+        android:pathData="M34,66 L34,74 L42,74"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="3.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:fillColor="#00000000" />
+    <!-- Bottom Right -->
+    <path
+        android:pathData="M66,74 L74,74 L74,66"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="3.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:fillColor="#00000000" />
+
+    <!-- Center Scanner / Sparkle AI Eye -->
+    <path
+        android:pathData="M54,40 C46.268,40 40,46.268 40,54 C40,61.732 46.268,68 54,68 C61.732,68 68,61.732 68,54 C68,46.268 61.732,40 54,40 Z"
+        android:fillColor="#38BDF8" />
+    <path
+        android:pathData="M54,46 C49.582,46 46,49.582 46,54 C46,58.418 49.582,62 54,62 C58.418,62 62,58.418 62,54 C62,49.582 58.418,46 54,46 Z"
+        android:fillColor="#FFFFFF" />
+    <path
+        android:pathData="M54,50 C51.791,50 50,51.791 50,54 C50,56.209 51.791,58 54,58 C56.209,58 58,56.209 58,54 C58,51.791 56.209,50 54,50 Z"
+        android:fillColor="#6366F1" />
+
+    <!-- Sparkle AI Star top right of center -->
+    <path
+        android:pathData="M66,38 L67.2,41 L70.2,42.2 L67.2,43.4 L66,46.4 L64.8,43.4 L61.8,42.2 L64.8,41 Z"
+        android:fillColor="#FBBF24" />
+</vector>

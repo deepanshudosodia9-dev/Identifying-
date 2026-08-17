@@ -1,0 +1,6 @@
+{
+  "name": "Thing Identifier",
+  "description": "AI-powered visual object identifier using Gemini Vision. Take a photo or upload an image to identify objects, explore features, and learn common uses.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
